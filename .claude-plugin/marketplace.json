@@ -7,44 +7,44 @@
     {
       "name": "artifacts-builder",
       "description": "Build multi-component HTML artifacts",
-      "source": "./",
+      "source": "./artifacts-builder",
       "strict": false,
-      "skills": ["./artifacts-builder"]
+      "skills": ["./"]
     },
     {
       "name": "brand-guidelines",
       "description": "Apply consistent brand guidelines and styling",
-      "source": "./",
+      "source": "./brand-guidelines",
       "strict": false,
-      "skills": ["./brand-guidelines"]
+      "skills": ["./"]
     },
     {
       "name": "canvas-design",
       "description": "Create visual art and designs",
-      "source": "./",
+      "source": "./canvas-design",
       "strict": false,
-      "skills": ["./canvas-design"]
+      "skills": ["./"]
     },
     {
       "name": "changelog-generator",
       "description": "Generate structured project changelogs",
-      "source": "./",
+      "source": "./changelog-generator",
       "strict": false,
-      "skills": ["./changelog-generator"]
+      "skills": ["./"]
     },
     {
       "name": "competitive-ads-extractor",
       "description": "Extract and analyze competitive advertisements",
-      "source": "./",
+      "source": "./competitive-ads-extractor",
       "strict": false,
-      "skills": ["./competitive-ads-extractor"]
+      "skills": ["./"]
     },
     {
       "name": "composio-skills",
       "description": "Composio integration skills",
-      "source": "./",
+      "source": "./composio-skills",
       "strict": false,
-      "skills": ["./composio-skills"]
+      "skills": ["./"]
     },
     {
       "name": "connect-apps-plugin",
@@ -54,16 +54,16 @@
     {
       "name": "connect-apps",
       "description": "App connection utilities",
-      "source": "./",
+      "source": "./connect-apps",
       "strict": false,
-      "skills": ["./connect-apps"]
+      "skills": ["./"]
     },
     {
       "name": "connect",
       "description": "General connection workflows",
-      "source": "./",
+      "source": "./connect",
       "strict": false,
-      "skills": ["./connect"]
+      "skills": ["./"]
     }
   ]
 }
