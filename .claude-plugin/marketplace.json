@@ -1,0 +1,53 @@
+{
+  "name": "mushfique-awesome-skills",
+  "owner": {
+    "name": "mushfique77-mmr"
+  },
+  "plugins": [
+    {
+      "name": "artifacts-builder",
+      "source": "./artifacts-builder",
+      "description": "Build multi-component HTML artifacts"
+    },
+    {
+      "name": "brand-guidelines",
+      "source": "./brand-guidelines",
+      "description": "Apply consistent brand guidelines and styling"
+    },
+    {
+      "name": "canvas-design",
+      "source": "./canvas-design",
+      "description": "Create visual art and designs"
+    },
+    {
+      "name": "changelog-generator",
+      "source": "./changelog-generator",
+      "description": "Generate structured project changelogs"
+    },
+    {
+      "name": "competitive-ads-extractor",
+      "source": "./competitive-ads-extractor",
+      "description": "Extract and analyze competitive advertisements"
+    },
+    {
+      "name": "composio-skills",
+      "source": "./composio-skills",
+      "description": "Composio integration skills"
+    },
+    {
+      "name": "connect-apps-plugin",
+      "source": "./connect-apps-plugin",
+      "description": "Connect external apps and workflows"
+    },
+    {
+      "name": "connect-apps",
+      "source": "./connect-apps",
+      "description": "App connection utilities"
+    },
+    {
+      "name": "connect",
+      "source": "./connect",
+      "description": "General connection workflows"
+    }
+  ]
+}
