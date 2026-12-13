@@ -6,48 +6,64 @@
   "plugins": [
     {
       "name": "artifacts-builder",
-      "source": "./artifacts-builder",
-      "description": "Build multi-component HTML artifacts"
+      "description": "Build multi-component HTML artifacts",
+      "source": "./",
+      "strict": false,
+      "skills": ["./artifacts-builder"]
     },
     {
       "name": "brand-guidelines",
-      "source": "./brand-guidelines",
-      "description": "Apply consistent brand guidelines and styling"
+      "description": "Apply consistent brand guidelines and styling",
+      "source": "./",
+      "strict": false,
+      "skills": ["./brand-guidelines"]
     },
     {
       "name": "canvas-design",
-      "source": "./canvas-design",
-      "description": "Create visual art and designs"
+      "description": "Create visual art and designs",
+      "source": "./",
+      "strict": false,
+      "skills": ["./canvas-design"]
     },
     {
       "name": "changelog-generator",
-      "source": "./changelog-generator",
-      "description": "Generate structured project changelogs"
+      "description": "Generate structured project changelogs",
+      "source": "./",
+      "strict": false,
+      "skills": ["./changelog-generator"]
     },
     {
       "name": "competitive-ads-extractor",
-      "source": "./competitive-ads-extractor",
-      "description": "Extract and analyze competitive advertisements"
+      "description": "Extract and analyze competitive advertisements",
+      "source": "./",
+      "strict": false,
+      "skills": ["./competitive-ads-extractor"]
     },
     {
       "name": "composio-skills",
-      "source": "./composio-skills",
-      "description": "Composio integration skills"
+      "description": "Composio integration skills",
+      "source": "./",
+      "strict": false,
+      "skills": ["./composio-skills"]
     },
     {
       "name": "connect-apps-plugin",
-      "source": "./connect-apps-plugin",
-      "description": "Connect external apps and workflows"
+      "description": "Connect external apps and workflows",
+      "source": "./connect-apps-plugin"
     },
     {
       "name": "connect-apps",
-      "source": "./connect-apps",
-      "description": "App connection utilities"
+      "description": "App connection utilities",
+      "source": "./",
+      "strict": false,
+      "skills": ["./connect-apps"]
     },
     {
       "name": "connect",
-      "source": "./connect",
-      "description": "General connection workflows"
+      "description": "General connection workflows",
+      "source": "./",
+      "strict": false,
+      "skills": ["./connect"]
     }
   ]
 }
